@@ -1,0 +1,27 @@
+.tnc-container{
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-top: 50px;
+    padding-top: 0;
+    text-align: justify;
+    font-family: cursive;
+    font-size: 20px;
+}
+
+.tnc-container h2{
+    text-align: center;
+    font-family: cursive;
+    font-size: 30px;
+}
+
+.tnc-container h4{
+    text-decoration: underline;
+}
+
+#tnc1{
+    /* border: solid red; */
+    width: 190px;
+    padding: 5px;
+    border-radius: 8px;
+    color: green;
+}

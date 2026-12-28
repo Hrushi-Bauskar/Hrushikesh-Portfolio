@@ -1,0 +1,25 @@
+.item-tool{
+    border-radius: 5px;
+    background-color: rgb(41, 41, 41);
+    padding: 5px;
+}
+
+.exp-container{
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-top: 50px;
+    padding-top: 0;
+    text-align: justify;
+    font-family: cursive;
+    font-size: 20px;
+}
+
+.exp-container h2{
+    text-align: center;
+    font-family: cursive;
+    font-size: 30px;
+}
+
+.exp-container h4{
+    text-decoration: underline;
+}

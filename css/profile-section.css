@@ -1,0 +1,35 @@
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    /* justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px; */
+}
+
+.profile-img {
+    width: 450px;
+    height: 450px;
+    margin: 80px;
+    flex-shrink: 0;
+    /* overflow: hidden; */
+    border-radius: 50%;
+    border: 4px solid #626262;
+}
+
+.profile-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.intro-section {
+    flex: 1;
+    padding: 20px;
+    margin-right: 50px;
+    text-align: justify;
+    font-family: cursive;
+    font-size: 20px;
+}

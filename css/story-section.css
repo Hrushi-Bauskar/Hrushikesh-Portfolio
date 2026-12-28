@@ -1,0 +1,21 @@
+.story-container{
+    margin-left: 25px;
+    margin-right: 25px;
+    padding-top: 0;
+    text-align: justify;
+    font-family: cursive;
+    font-size: 20px;
+}
+
+.story-container h2{
+    text-align: center;
+    font-family: cursive;
+    font-size: 30px;
+}
+
+.story-container p{
+    text-align: justify;
+    font-family: cursive;
+    font-size: 20px;
+    text-indent: 30px;
+}
